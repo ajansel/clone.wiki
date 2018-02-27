@@ -80,7 +80,7 @@
         likes: 84,
         current_user_likes: true,
         content: {
-          title: '',
+          title: 'The Wars to Come',
           body: "TYRION: What is it that you want, exactly? VARYS: Peace. Prosperity. A land where the powerful do not prey on the powerless.TYRION: Where the castles are made of gingerbread and the moats are filled with blackberry wine. The powerful have always preyed on the powerless; that’s how they became powerful in the first place. VARYS: Perhaps. And perhaps we’ve grown so used to horror we assume there’s no other way.",
         }
       }
